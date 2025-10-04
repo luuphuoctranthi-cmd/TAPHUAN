@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic A4: Ứng Dụng AI Google trong Dạy và Học</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f1f5f9; /* slate-100 */
+        }
+        .a4-sheet {
+            width: 100%;
+            max-width: 1200px; /* Tăng chiều rộng cho khổ ngang */
+            max-height: calc(100vh - 4rem); /* Đảm bảo sheet vừa với chiều cao màn hình */
+            min-height: auto; /* Để chiều cao tự động theo nội dung */
+            aspect-ratio: 297 / 210; /* Tỷ lệ A4 ngang */
+            padding: 0;
+            margin: 1rem auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .content-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .content-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-card {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+                margin: 0;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .a4-sheet {
+                margin: 0;
+                box-shadow: none;
+                width: 29.7cm;
+                height: 21cm;
+                max-width: none;
+                border: none;
+            }
+            .content-card:hover {
+                transform: none;
+                box-shadow: none;
+            }
+            .animate-card {
+                animation: none;
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body class="p-4">
+
+    <div id="a4-sheet" class="a4-sheet">
+        <!-- HEADER -->
+        <header class="relative text-white p-4 bg-slate-800">
+             <div class="absolute inset-0 bg-gradient-to-br from-sky-900 to-slate-900 opacity-80"></div>
+             <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+            <div class="relative z-10 flex flex-col items-center text-center py-2">
+                <div class="flex-grow">
+                    <p class="font-semibold text-sky-300 tracking-wider text-sm uppercase">ỦY BAN NHÂN DÂN PHƯỜNG TÂN MỸ</p>
+                    <p class="text-slate-200 text-xs uppercase tracking-wider mt-1">TRƯỜNG TIỂU HỌC LÊ VĂN TÁM</p>
+                    <h1 class="text-3xl font-extrabold mt-3 leading-tight drop-shadow-md">
+                        CHUYÊN ĐỀ TẬP HUẤN ỨNG DỤNG TRÍ TUỆ NHÂN TẠO (AI)
+                    </h1>
+                    <h2 class="text-base font-medium text-slate-200 mt-1">Hỗ trợ hoạt động dạy và học dựa trên công nghệ Google</h2>
+                </div>
+            </div>
+            <div class="absolute z-10 bottom-2 right-4">
+                <p class="text-sm italic text-slate-300">Thành phố Hồ Chí Minh, ngày 07 tháng 10 năm 2025</p>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-grow p-4 flex flex-col">
+            <h3 class="text-2xl font-bold text-center text-slate-800 mb-1">NỘI DUNG TẬP HUẤN</h3>
+            <p class="text-center text-slate-600 text-sm mb-2 max-w-3xl mx-auto">(Ứng dụng các tính năng cao cấp của Gemini hỗ trợ việc dạy học; Thực hành NotebookLM)</p>
+            <div class="w-20 h-1 bg-sky-500 mx-auto mb-4"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 flex-grow">
+                <!-- Column 1 -->
+                <div class="flex flex-col gap-4">
+                    <div class="content-card flex items-start gap-4 p-4 bg-slate-50 rounded-lg border-l-4 border-sky-500 animate-card" style="animation-delay: 0.1s;">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-sky-100 text-sky-600 flex items-center justify-center"><i data-lucide="layers-3" class="w-6 h-6"></i></div>
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-sky-800">Deep Research, Canvas, Infographic & Web Tương Tác</h4>
+                            <p class="text-sm text-slate-600 mt-1">Nghiên cứu sâu, sáng tạo trực quan và xây dựng trang web bài học không cần code.</p>
+                            <div class="mt-2 flex items-center justify-between">
+                                <p class="text-xs font-semibold text-sky-700">GVBC: TRẦN THỊ LƯU PHƯỚC</p>
+                                <a href="https://gemini.google.com/" target="_blank" class="no-print bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1.5 rounded-full hover:bg-sky-200 transition-colors inline-flex items-center gap-1.5">Truy cập <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="content-card flex items-start gap-4 p-4 bg-slate-50 rounded-lg border-l-4 border-rose-500 animate-card" style="animation-delay: 0.2s;">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center"><i data-lucide="gem" class="w-6 h-6"></i></div>
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-rose-800">Tạo Gem</h4>
+                            <p class="text-sm text-slate-600 mt-1">Xây dựng "Gem" - trợ lý AI chuyên gia được tùy chỉnh cho nhu cầu học tập.</p>
+                             <div class="mt-2 flex items-center justify-between">
+                                <p class="text-xs font-semibold text-rose-700">GVBC: LÊ DẠ TRÚC PHƯƠNG</p>
+                                <a href="https://gemini.google.com/" target="_blank" class="no-print bg-rose-100 text-rose-800 text-xs font-bold px-3 py-1.5 rounded-full hover:bg-rose-200 transition-colors inline-flex items-center gap-1.5">Truy cập <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-card flex items-start gap-4 p-4 bg-slate-50 rounded-lg border-l-4 border-amber-500 animate-card" style="animation-delay: 0.3s;">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center"><i data-lucide="book-heart" class="w-6 h-6"></i></div>
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-amber-800">Tạo Storybook</h4>
+                            <p class="text-sm text-slate-600 mt-1">Sáng tác và minh họa những câu chuyện kỹ thuật số sinh động, hấp dẫn.</p>
+                             <div class="mt-2 flex items-center justify-between">
+                                <p class="text-xs font-semibold text-amber-700">GVBC: HEN THỊ CẨM HƯỜNG</p>
+                                <a href="https://gemini.google.com/" target="_blank" class="no-print bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full hover:bg-amber-200 transition-colors inline-flex items-center gap-1.5">Truy cập <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Column 2 -->
+                <div class="flex flex-col gap-4">
+                    <div class="content-card flex items-start gap-4 p-4 bg-slate-50 rounded-lg border-l-4 border-indigo-500 animate-card" style="animation-delay: 0.4s;">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center"><i data-lucide="clapperboard" class="w-6 h-6"></i></div>
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-indigo-800">Google AI Studio: Tạo Podcast & Video</h4>
+                            <p class="text-sm text-slate-600 mt-1">Tự động hóa việc tạo nội dung âm thanh và video cho bài giảng.</p>
+                             <div class="mt-2 flex items-center justify-between">
+                                <p class="text-xs font-semibold text-indigo-700">GVBC: ĐẶNG HỒNG THẢO ANH</p>
+                                <a href="https://aistudio.google.com/" target="_blank" class="no-print bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1.5 rounded-full hover:bg-indigo-200 transition-colors inline-flex items-center gap-1.5">Truy cập <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-card flex items-start gap-4 p-4 bg-emerald-50 rounded-lg border-l-4 border-emerald-500 animate-card" style="animation-delay: 0.5s;">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center"><i data-lucide="notebook-pen" class="w-6 h-6"></i></div>
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-emerald-800">Thực hành NotebookLM</h4>
+                            <p class="text-sm text-slate-600 mt-1 mb-2">Ứng dụng vào tình huống thực tế của giáo viên:</p>
+                            <ul class="text-sm text-slate-700 space-y-1.5 list-disc list-inside">
+                                <li>Viết báo cáo, sáng kiến kinh nghiệm, nghiên cứu khoa học.</li>
+                                <li>Tra cứu thông tin từ nguồn dữ liệu, tóm tắt tài liệu công văn.</li>
+                                <li>Tiết kiệm thời gian cho các công việc hành chính.</li>
+                                <li>Soạn giáo án, tạo câu hỏi, giải đáp thắc mắc từ kho tài liệu riêng.</li>
+                            </ul>
+                            <div class="mt-2 flex items-center justify-between">
+                                <p class="text-xs font-semibold text-emerald-700">GVBC: NGUYỄN HOÀNG YẾN NHI</p>
+                                <a href="https://notebooklm.google.com/" target="_blank" class="no-print bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-full hover:bg-emerald-200 transition-colors inline-flex items-center gap-1.5">Truy cập <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex justify-end items-center gap-4">
+                        <!-- TÀI LIỆU TẬP HUẤN -->
+                        <a href="https://docs.google.com/document/d/1ZX04NyLjAw6pReXgymfx2rHmNCuXUL9vJ-YApn9-fL8/edit?usp=sharing" target="_blank" class="no-print flex items-center gap-3 p-2 rounded-lg hover:bg-slate-200 transition-colors cursor-pointer">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://docs.google.com/document/d/1ZX04NyLjAw6pReXgymfx2rHmNCuXUL9vJ-YApn9-fL8/edit?usp=sharing&qzone=1" alt="QR Code Tài liệu" class="rounded-md w-14 h-14">
+                            <div class="text-left">
+                                <p class="text-xs font-semibold text-slate-700">Tài liệu tập huấn</p>
+                                <p class="text-xs text-slate-500 font-medium">Quét mã hoặc nhấn để tải</p>
+                            </div>
+                        </a>
+                        <!-- NỘP SẢN PHẨM -->
+                         <a href="https://forms.gle/Xr9cdc2roLrgREvD8" target="_blank" class="no-print flex items-center gap-3 p-2 rounded-lg hover:bg-slate-200 transition-colors cursor-pointer">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://forms.gle/Xr9cdc2roLrgREvD8&qzone=1" alt="QR Code Nộp bài" class="rounded-md w-14 h-14">
+                            <div class="text-left">
+                                <p class="text-xs font-semibold text-slate-700">Nộp sản phẩm thực hành</p>
+                                <p class="text-xs text-slate-500 font-medium">Quét mã hoặc nhấn để nộp</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- FOOTER -->
+        <footer class="mt-auto p-3 bg-slate-100 border-t border-slate-200">
+            <div class="text-center">
+                <p class="font-bold text-slate-700 text-sm uppercase tracking-wider">CHUYÊN ĐỀ TẬP HUẤN AI NÂNG CAO</p>
+                <p class="text-xs text-slate-500 font-semibold mt-0.5">NĂM HỌC: 2025 - 2026</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        lucide.createIcons();
+    </script>
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+        // Your web app's Firebase configuration
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        const firebaseConfig = {
+            apiKey: "AIzaSyAJICAStQGDedP-IyM0cPlVSLLilS_jitI",
+            authDomain: "taphuan-10479.firebaseapp.com",
+            projectId: "taphuan-10479",
+            storageBucket: "taphuan-10479.appspot.com",
+            messagingSenderId: "569535378385",
+            appId: "1:569535378385:web:f409a982c37156eece26f0",
+            measurementId: "G-G3J2781B7C"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+    </script>
+</body>
+</html>
